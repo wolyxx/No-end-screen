@@ -6,16 +6,16 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "yourname.no-end-screen",
+	"id": "wolyxx.no-end-screen",
 	"name": "No End Screen",
 	"version": "v1.0.0",
-	"developer": "YourName",
-	"description": "Убирает экран Level Complete после прохождения уровня.",
+	"developer": "wolyxx",
+	"description": "Disables the end screen when you complete a level.",
 	"settings": {
 		"hide-end-screen": {
 			"type": "bool",
-			"name": "Убирать End Screen",
-			"description": "Если включено, экран после прохождения не появляется и игра сама выходит из уровня. Если выключено, всё работает как обычно.",
+			"name": "Disable end screen",
+			"description": "When enabled, the end screen doesn't appear after completing a level.",
 			"default": true
 		}
 	}
