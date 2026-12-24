@@ -3,10 +3,9 @@
 
 using namespace geode::prelude;
 
-class $modify(NoEndScreenPlayLayer, PlayLayer) {
+class $modify(PlayLayer) {
     void showEndLayer() {
-        if (!Mod::get()->getSettingValue<bool>("hide-end-screen")) {
-            PlayLayer::showEndLayer();
-        }
+        if (Mod::get()->getSettingValue<bool>("hide-end-screen")) return;
+        PlayLayer::showEndLayer();
     }
 };
