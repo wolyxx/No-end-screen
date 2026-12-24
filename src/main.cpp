@@ -7,9 +7,6 @@ class $modify(NoEndScreenPlayLayer, PlayLayer) {
     void showEndLayer() {
         if (!Mod::get()->getSettingValue<bool>("hide-end-screen")) {
             PlayLayer::showEndLayer();
-            return;
         }
-
-        this->onQuit();
     }
 };
