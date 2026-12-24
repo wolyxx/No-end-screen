@@ -1,0 +1,22 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "yourname.no-end-screen",
+	"name": "No End Screen",
+	"version": "v1.0.0",
+	"developer": "YourName",
+	"description": "Убирает экран Level Complete после прохождения уровня.",
+	"settings": {
+		"hide-end-screen": {
+			"type": "bool",
+			"name": "Убирать End Screen",
+			"description": "Если включено, экран после прохождения не появляется и игра сама выходит из уровня. Если выключено, всё работает как обычно.",
+			"default": true
+		}
+	}
+}
